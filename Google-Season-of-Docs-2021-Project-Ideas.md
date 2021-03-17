@@ -56,3 +56,9 @@ OCDS is used in a variety of ways and we track that usage in order to continuous
 | Design work | 2,500 | A main contributor to the [Executable Books](https://executablebooks.org/en/latest/) project will improve navigation to make guidance easier to find, and add interface elements to give pages a visual hierarchy. |
 | User testing | 500 | The project team will test the new documentation with users to collect feedback and identify fixes or future work. |
 | **Total** | 15,000 | |
+
+## Additional information
+
+**Previous experience with technical writers or documentation:** The project's team includes many technical writers who have contributed to the OCDS documentation, both in terms of content and technology (writing Sphinx extensions, etc.).
+
+Contributors create and discuss issues on GitHub. This is the opportunity to clarify the problem and agree on solutions. If the issue is thorny, contributors can discuss the issue on a call. If the issue involves authoring a lot of new content, a technical writer drafts an outline for review before filling in the content. Then, the technical writer authors a pull request, which is reviewed by one or more contributors. If the review requires discussion, a call is organized. A draft website is automatically built, which is especially useful when reviewing changes to the user interface. After discussing and resolving all comments, the pull request is approved and merged.
