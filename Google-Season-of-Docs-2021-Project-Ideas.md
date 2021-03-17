@@ -53,6 +53,6 @@ OCDS is used in a variety of ways and we track that usage in order to continuous
 | Item | Amount | Notes |
 | - | - | - |
 | Technical writer | 12,000 | |
-| Design work | 2,500 | A main contributor to the [Executable Books](https://executablebooks.org/en/latest/) project will improve navigation to make guidance easier to find, and add interface elements to give pages a visual hierarchy |
-| User testing | 500 | The project team will test the new documentation with users to collect feedback and identify fixes or future work |
+| Design work | 2,500 | A main contributor to the [Executable Books](https://executablebooks.org/en/latest/) project will improve navigation to make guidance easier to find, and add interface elements to give pages a visual hierarchy. |
+| User testing | 500 | The project team will test the new documentation with users to collect feedback and identify fixes or future work. |
 | **Total** | 15,000 | |
