@@ -30,7 +30,7 @@ Work that is out-of-scope for this project:
 
 A technical writer for this project would need:
 
-* Understanding of technical definitions detailed in our reference schema https://standard.open-contracting.org/latest/en/schema/
+* Understanding of technical definitions detailed in our [reference schema](https://standard.open-contracting.org/latest/en/schema/)
 * Ability to reconcile differences across OCDS versions with a focus on clarity
 * Ability to translate technical documentation into easy-to-understand language
 
