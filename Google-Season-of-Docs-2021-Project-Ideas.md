@@ -46,9 +46,9 @@ We will gather qualitative feedback on guidance materials by testing with existi
 
 OCDS is used in a variety of ways and we track that usage in order to continuously improve our documentation. For this project, our main objective is to improve guidance materials and thus the main metric for tracking success is the number of people accessing and using these materials. We will track three metrics to gauge usage of guidance materials:
 
-* Number of page visitors to guidance materials (google analytics > increase)
-* Number of new page visitors to guidance materials (google analytics > increase)
-* Number of questions to our helpdesk requesting support/clarity on technical definitions (helpdesk CRM > reduce)
+* Number of page visitors to guidance materials (web analytics → increase)
+* Number of new page visitors to guidance materials (web analytics → increase)
+* Number of questions to our helpdesk requesting support/clarity on technical definitions (helpdesk tickets → decrease)
 
 ## Budget
 
