@@ -1,6 +1,6 @@
 # Align the Guidance and Reference sections of the Open Contracting Data Standard
 
-**TECHNICAL WRITERS**: If interested in this project, please contact jmckinney@open-contracting.org
+**TECHNICAL WRITERS**: If interested in this project, please contact James McKinney, jmckinney@open-contracting.org
 
 ## About the Open Contracting Data Standard
 
