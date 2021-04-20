@@ -1,6 +1,6 @@
 # Align the Guidance and Reference sections of the Open Contracting Data Standard
 
-**TECHNICAL WRITERS**: If interested in this project, please contact James McKinney, jmckinney@open-contracting.org
+**TECHNICAL WRITERS**: If interested in this project, please contact James McKinney, jmckinney@open-contracting.org. Please also refer to the Google Season of Docs [Technical writer guide](https://developers.google.com/season-of-docs/docs/tech-writer-guide) to prepare your statement of interest.
 
 ## About the Open Contracting Data Standard
 
