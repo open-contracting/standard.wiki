@@ -2,6 +2,8 @@
 
 **TECHNICAL WRITERS**: If interested in this project, please contact James McKinney, jmckinney@open-contracting.org. Please also refer to the Google Season of Docs [Technical writer guide](https://developers.google.com/season-of-docs/docs/tech-writer-guide) to prepare your statement of interest.
 
+**Please submit your statement of interest by May 3.**
+
 ## About the Open Contracting Data Standard
 
 Our world runs on public contracts. We make sure they are open, fair & efficient. The [Open Contracting Data Standard](https://standard.open-contracting.org/latest/en/) (OCDS) is a core product of the [Open Contracting Partnership](https://www.open-contracting.org/) (OCP), which enables disclosure of data and documents at all stages of contracting processes by defining a common data model. It was created to support organizations around the world to increase contracting transparency, and allow deeper analysis of contracting data by a wide range of users. Version 1.0.0 was developed for the Open Contracting Partnership by the [World Wide Web Foundation](https://standard.open-contracting.org/latest/en/) and the [World Bank](https://www.worldbank.org/en/home) in 2015. We’re now on version 1.1.5 which was released in 2020.
