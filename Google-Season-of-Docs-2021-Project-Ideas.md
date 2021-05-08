@@ -1,5 +1,7 @@
 # Align the Guidance and Reference sections of the Open Contracting Data Standard
 
+**WRITER SELECTED**: Thank you to all the technical writers who expressed interest in this project. We have selected @ColinMaudry, who has excellent experience with ontologies, procurement and OCDS itself.
+
 **TECHNICAL WRITERS**: If interested in this project, please contact James McKinney, jmckinney@open-contracting.org. Please also refer to the Google Season of Docs [Technical writer guide](https://developers.google.com/season-of-docs/docs/tech-writer-guide) to prepare your statement of interest.
 
 **Please submit your statement of interest by May 3.**
