@@ -1,6 +1,6 @@
 # Align the Guidance and Reference sections of the Open Contracting Data Standard
 
-**WRITER SELECTED**: Thank you to all the technical writers who expressed interest in this project. We have selected [@ColinMaudry](https://github.com/ColinMaudry), who has excellent experience with ontologies, procurement and OCDS itself.
+**WRITER SELECTED**: Thank you to all the technical writers who expressed interest in this project. We are excited to work with [@ColinMaudry](https://github.com/ColinMaudry), who has excellent experience with ontologies, procurement and OCDS itself.
 
 ----
 
